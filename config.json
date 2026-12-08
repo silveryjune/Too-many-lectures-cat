@@ -1,0 +1,15 @@
+{
+  "author": "SilveryJune",
+  "character": {
+    "id": "cat",
+    "name": "고양이",
+    "sprites": "assets/sprites/cat",
+    "persona": "characters/cat.md"
+  },
+  "tts": {
+    "provider": "fish",
+    "reference_id": "f6e7702b82c544dd8db700feb76d78ce",
+    "model": "s3-pro-free",
+    "speed": 1.0
+  }
+}
